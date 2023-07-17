@@ -1,0 +1,2 @@
+## Buff Reminders
+Reminds the Galaxy leadership team to provide the daily buffs if the team has not reported to the bot that the buffs have been updated by the buff due time of 00:00 (12 AM) Central Time.  This is done by sending a buffcat (:BuffCat:) emote to the leadership channel within 5 hours of the due time.
