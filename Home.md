@@ -1,1 +1,1 @@
-Welcome to the GalaxyBotv2 wiki!
+Welcome to the GalaxyBotv2 wiki!  Please use the sidebar to find useful information regarding the GalaxyBot.
